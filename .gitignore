@@ -1,0 +1,14 @@
+# Generated data artifacts (do not commit large CSVs)
+data/*.csv
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Generated plots
+*.png
